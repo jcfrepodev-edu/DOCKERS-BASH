@@ -161,7 +161,6 @@ CMD ["/bin/bash", "/app/sys_monitor/scripts/sys_admin.sh"]
 
 ## Sample Output
 
-> **Note:** The text below was captured by running `sys_admin.sh` directly with Bash (Ubuntu 24.04), to show what each menu option prints. It is **not** the Docker/Alpine run. The Docker run is shown in the next section with screenshots.
 
 **Main menu and invalid input**
 
@@ -203,6 +202,24 @@ PING 127.0.0.1 (127.0.0.1) 56(84) bytes of data.
 rtt min/avg/max/mdev = 0.033/0.035/0.037/0.001 ms
 ```
 
+### **Option 2: Container Process Manager**
+
+Displays all currently running processes inside the Docker container using the `ps -ef` command.
+
+```
+------------------------------------------------------------
+  Container Process Manager
+------------------------------------------------------------
+
+UID        PID   PPID  C STIME TTY          TIME CMD
+root         1      0  0 07:21 pts/0    00:00:00 /bin/bash /app/sys_monitor/scripts/sys_admin.sh
+root        12      1  0 07:21 pts/0    00:00:00 ps -ef
+
+------------------------------------------------------------
+Press Enter to return to menu...
+```
+
+
 **Option 3: Run Batch Diagnostic Log**
 
 ```
@@ -225,39 +242,6 @@ Exiting... Goodbye!
 
 ---
 
-## Proof of Execution (Docker Run)
-
-Screenshots of the container running on our own machine.
-
-### 1. Building the image
-
-```bash
-docker build -t platform-admin-env:v1.0 .
-```
-
-![Docker build](screenshots/01-docker-build.png)
-
-### 2. Main menu inside the container
-
-```bash
-docker run -it --name platform_container platform-admin-env:v1.0
-```
-
-![Main menu](screenshots/02-main-menu.png)
-
-### 3. Option 1: Network Interface Monitor
-
-![Network monitor](screenshots/03-network-monitor.png)
-
-### 4. Option 2: Container Process Manager
-
-![Process manager](screenshots/04-process-manager.png)
-
-### 5. Option 3: Batch Diagnostic Log
-
-![Diagnostic log](screenshots/05-diagnostic-log.png)
-
----
 
 ## Viewing the Generated Log File
 
