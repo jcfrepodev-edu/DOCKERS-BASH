@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35931694/README.md)
 # Containerized Platform Administration Environment (Alpine OS)
 
 A lightweight, containerized admin toolkit built on **Alpine Linux**. It packages a Bash menu script (`sys_admin.sh`) into a Docker image so the same diagnostic tools run the same way on any machine with Docker.
