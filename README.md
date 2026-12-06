@@ -202,9 +202,7 @@ PING 127.0.0.1 (127.0.0.1) 56(84) bytes of data.
 rtt min/avg/max/mdev = 0.033/0.035/0.037/0.001 ms
 ```
 
-### **Option 2: Container Process Manager**
-
-Displays all currently running processes inside the Docker container using the `ps -ef` command.
+ **Option 2: Container Process Manager**
 
 ```
 ------------------------------------------------------------
