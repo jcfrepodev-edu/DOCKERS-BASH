@@ -1,6 +1,6 @@
-# Containerized Platform Administration Environment (Alpine OS)
+# Containerized Platform Administration Environment
 
-A lightweight, containerized admin toolkit built on **Alpine Linux**. It packages a Bash menu script (`sys_admin.sh`) into a Docker image so the same diagnostic tools run the same way on any machine with Docker.
+A lightweight, containerized admin toolkit. It packages a Bash menu script (`sys_admin.sh`) into a Docker image so the same diagnostic tools run the same way on any machine with Docker.
 
 The menu lets you:
 
