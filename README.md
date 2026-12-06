@@ -13,15 +13,14 @@ The menu lets you:
 ## Table of Contents
 
 1. [Features](#features)
-2. [Project Structure](#project-structure)
-3. [Requirements](#requirements)
-4. [How to Build and Run](#how-to-build-and-run)
-5. [Dockerfile Explained](#dockerfile-explained)
-6. [Script Walkthrough](#script-walkthrough)
-7. [Sample Output](#sample-output)
-8. [Viewing the Generated Log File](#viewing-the-generated-log-file)
-9. [Troubleshooting](#troubleshooting)
-10. [Contributors](#contributors)
+2. [Requirements](#requirements)
+3. [How to Build and Run](#how-to-build-and-run)
+4. [Dockerfile Explained](#dockerfile-explained)
+5. [Script Walkthrough](#script-walkthrough)
+6. [Sample Output](#sample-output)
+7. [Viewing the Generated Log File](#viewing-the-generated-log-file)
+8. [Troubleshooting](#troubleshooting)
+9. [Contributors](#contributors)
 
 ---
 
@@ -36,26 +35,6 @@ The menu lets you:
 
 Any other input shows an **invalid option** message and returns to the menu.
 
----
-
-## Project Structure
-
-```
-.
-├── Dockerfile
-├── README.md
-├── .gitattributes
-├── scripts/
-│   └── sys_admin.sh
-└── screenshots/
-    ├── 01-docker-build.png
-    ├── 02-main-menu.png
-    ├── 03-network-monitor.png
-    ├── 04-process-manager.png
-    └── 05-diagnostic-log.png
-```
-
----
 
 ## Requirements
 
