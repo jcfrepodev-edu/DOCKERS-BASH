@@ -286,10 +286,10 @@ Then open the `sys_diag_<timestamp>.log` file in the `logs/` folder.
 
 | Name | Contribution |
 |---|---|
-| Erick | Dockerfile: base image, working directory and script copy |
+| Erick | Dockerfile: working directory and script copy |
 | Carl | Dockerfile: execute permissions and startup command |
-| _Add other members here_ | _Their part_ |
+| JC | Dockerfile & Github repo |
+| Ryan | Debugging |
+| Joshua | sys_admin.sh/bash script |
 
 ---
-
-*Built as a finals project: containerized deployment of the midterm diagnostic scripts.*
