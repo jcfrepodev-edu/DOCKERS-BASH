@@ -19,10 +19,9 @@ The menu lets you:
 5. [Dockerfile Explained](#dockerfile-explained)
 6. [Script Walkthrough](#script-walkthrough)
 7. [Sample Output](#sample-output)
-8. [Proof of Execution (Docker Run)](#proof-of-execution-docker-run)
-9. [Viewing the Generated Log File](#viewing-the-generated-log-file)
-10. [Troubleshooting](#troubleshooting)
-11. [Contributors](#contributors)
+8. [Viewing the Generated Log File](#viewing-the-generated-log-file)
+9. [Troubleshooting](#troubleshooting)
+10. [Contributors](#contributors)
 
 ---
 
